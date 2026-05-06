@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab3_Kupriyanov_Ilya", "Lab3_Kupriyanov_Ilya\Lab3_Kupriyanov_Ilya.csproj", "{0D618631-2AF8-4B45-960E-14D92EB0F48C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab3_Kupriyanov_Ilya_Tests", "Lab3_Kupriyanov_Ilya_Tests\Lab3_Kupriyanov_Ilya_Tests.csproj", "{F89E346F-13C0-4CC6-8E47-9004E08939F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0D618631-2AF8-4B45-960E-14D92EB0F48C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D618631-2AF8-4B45-960E-14D92EB0F48C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D618631-2AF8-4B45-960E-14D92EB0F48C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D618631-2AF8-4B45-960E-14D92EB0F48C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F89E346F-13C0-4CC6-8E47-9004E08939F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F89E346F-13C0-4CC6-8E47-9004E08939F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F89E346F-13C0-4CC6-8E47-9004E08939F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F89E346F-13C0-4CC6-8E47-9004E08939F5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D90EF732-D128-4A1B-A3E8-21D8B701A4C5}
+	EndGlobalSection
+EndGlobal
